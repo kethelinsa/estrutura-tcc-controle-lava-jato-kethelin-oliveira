@@ -1,4 +1,4 @@
-# Nome do Projeto Sistema de Gestão e Controle de Lava Jato
+Sistema de Gestão e Controle de Lava Jato
 
 > **Projeto de Conclusão de Curso (TCC)** apresentado ao Curso Técnico em Desenvolvimento de Sistemas como requisito parcial para obtenção do título de Técnico em Desenvolvimento de Sistemas.
 
